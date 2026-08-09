@@ -1,0 +1,15 @@
+{
+  "name": "花牌之戀",
+  "short_name": "花牌之戀",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#4f67d8",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
